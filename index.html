@@ -552,7 +552,25 @@
 				</div>
 			</div>
 
-			<div class="row d-flex"> <!-- Project 1 -->
+			<div class="row d-flex"> 
+				<div class="col-md-4 d-flex ftco-animate">
+					<div class="blog-entry w-100">
+						<div class="text mt-3 d-block">
+							<h3 class="heading"> Text-to-SQL Agent with Guardrails and Human Approval </h3>
+							<p> Engineered a LangGraph-based Text-to-SQL agent using Gemini and PostgreSQL, featuring SQL generation,
+								AST-based validation (SQLGlot), automated error correction, and up to 3 retry attempts.</p>
+							<p> Implemented six-layer SQL security with read-only permissions, input filtering, prompt constraints, transaction timeouts, 
+								and PII masking; blocked 11 adversarial prompts without LLM calls and Gemini rejected the remaining 24. </p>
+							<p> Integrated human-in-the-loop approval for sensitive or high-cost queries and Redis caching, 
+								eliminating LLM calls for repeated questions while re-validating and executing SQL against live data. </p>
+							<p> Implemented LangSmith observability and 46-case evaluation, achieving 46/46 evaluated cases, 4.9s P50 latency, and $0.027 total evaluation cost; 
+								developed offline pytest coverage for security, caching, and end-to-end workflows. </p>
+						</div>
+					</div>
+				</div> 
+				
+				
+				<!-- Project 2 -->
 				<div class="col-md-4 d-flex ftco-animate">
 					<div class="blog-entry w-100">
 						<div class="text mt-3 d-block">
